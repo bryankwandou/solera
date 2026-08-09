@@ -15,9 +15,8 @@ const COLUMNS = [
     heading: "Create",
     links: [
       { href: "/create", label: "Mint a piece" },
-      { href: "/create/collection", label: "New collection" },
-      { href: "/import", label: "Import a catalogue" },
-      { href: "/burn", label: "Burn" },
+      { href: "/burn", label: "Burn an edition" },
+      { href: "/auctions", label: "Consign to auction" },
     ],
   },
   {
@@ -25,7 +24,10 @@ const COLUMNS = [
     links: [
       { href: "/provenance", label: "How provenance carries" },
       { href: "/parity", label: "Locked parity pricing" },
-      { href: "/docs", label: "Documentation" },
+      {
+        href: "https://objkt.com/@nayrbryangaming/created",
+        label: "The originals on Tezos",
+      },
       {
         href: "https://github.com/bryankwandou/solera",
         label: "Source",

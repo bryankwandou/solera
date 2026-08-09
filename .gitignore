@@ -43,3 +43,5 @@ next-env.d.ts
 # devnet treasury secret — never commit
 .treasury-devnet.json
 .env.local
+
+.vercel

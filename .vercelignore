@@ -1,0 +1,6 @@
+node_modules
+.next
+.git
+.treasury-devnet.json
+.env.local
+public/art
