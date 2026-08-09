@@ -45,3 +45,6 @@ next-env.d.ts
 .env.local
 
 .vercel
+
+# 2.25 GB of mirrored full-res artwork — kept on disk, not in the repo
+public/art/
